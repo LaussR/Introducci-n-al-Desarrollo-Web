@@ -1,0 +1,273 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES */
+:root {
+    --rojo: #d03b40;
+    --beige: #ded6c0;
+    --blanco: #f5f0ed;
+    --gris: #241d1b;
+
+    --texto-claro: #f5f0ed;
+    --texto-oscuro: #3c3c3b;
+}
+
+.logo img {
+    height: 40px; /* ajusta según el diseño */
+}
+
+/* BODY */
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    color: var(--texto-oscuro);
+}
+
+/* TIPOGRAFÍA */
+h1 {
+    font-size: 44px;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+p {
+    font-size: 16px;
+}
+
+/*HER0 */
+.hero {
+    background: url("../img/Fondo1.jpg") center/cover no-repeat;
+    min-height: 600px;
+    color: var(--blanco);
+    position: relative;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--blanco);
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.hero-content {
+    text-align: center;
+    margin-top: 150px;
+}
+
+/* BLOQUES ROJO / BEIGE*/
+.bloques {
+    display: flex;
+}
+
+.bloque {
+    flex: 1;
+    padding: 80px 40px;
+    min-height: 300px;
+    text-align: center;
+}
+
+.rojo {
+    background: var(--rojo);
+    color: var(--texto-claro);
+}
+
+.beige {
+    background: var(--beige);
+    color: var(--texto-oscuro);
+}
+
+/* DESAYUNO*/
+.desayuno {
+    background: url("../img/Fondo2.jpg") center/cover no-repeat;
+    min-height: 500px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    text-align: center;
+    color: var(--blanco);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: 2px solid var(--blanco);
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--blanco);
+}
+
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features {
+    background-color: var(--beige);
+    padding: 80px 60px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+
+.feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.icon {
+    min-width: 100px;
+    height: 100px;
+    background-color: var(--rojo);
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon img {
+    width: 45px;
+}
+
+.feature h3 {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--texto-oscuro);
+    margin-bottom: 10px;
+}
+
+.feature p {
+    font-size: 16px;
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+/* ======================
+   FOOTER
+====================== */
+.footer {
+    background: var(--gris);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+@media (max-width: 992px) {
+
+    .bloques {
+        flex-direction: column;
+    }
+
+    .nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+
+    .features {
+        grid-template-columns: 1fr;
+        padding: 60px 20px;
+    }
+
+    .feature {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .icon {
+        margin-bottom: 20px;
+    }
+
+/* ======================
+   MENU RESPONSIVE JS
+====================== */
+
+.hamburguesa {
+    display: none;
+    font-size: 30px;
+    text-decoration: none;
+    color: var(--blanco);
+}
+
+/* Solo en móvil */
+@media (max-width: 992px) {
+
+    .nav {
+        position: relative;
+    }
+
+    .hamburguesa {
+        display: block;
+        font-size: 30px;
+        color: var(--blanco);
+        position: absolute;
+        right: 20px;
+        top: 20px;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        background: var(--gris);
+        padding: 20px 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-desplegado {
+        display: flex;
+    }
+}
+}
